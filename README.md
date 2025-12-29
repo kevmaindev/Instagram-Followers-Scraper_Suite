@@ -35,7 +35,7 @@ The tool uses Instagram's private API endpoints with proper session authenticati
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/Instagram-Followers-Scraper_Suite.git
+   git clone https://github.com/kevmaindev/Instagram-Followers-Scraper_Suite.git
    cd Instagram-Followers-Scraper_Suite
    ```
 
